@@ -1,6 +1,12 @@
 {
  "snapshots": [
   {
+   "file": "2026-12-07-morning.json",
+   "date": "2026-12-07",
+   "slot": "morning",
+   "label": "2026-12-07 오전"
+  },
+  {
    "file": "2026-12-06-morning.json",
    "date": "2026-12-06",
    "slot": "morning",
@@ -341,18 +347,6 @@
    "date": "2026-10-23",
    "slot": "evening",
    "label": "2026-10-23 오후"
-  },
-  {
-   "file": "2026-10-22-morning.json",
-   "date": "2026-10-22",
-   "slot": "morning",
-   "label": "2026-10-22 오전"
-  },
-  {
-   "file": "2026-10-22-evening.json",
-   "date": "2026-10-22",
-   "slot": "evening",
-   "label": "2026-10-22 오후"
   }
  ]
 }
