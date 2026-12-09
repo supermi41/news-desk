@@ -7,6 +7,12 @@
    "label": "2026-12-09 오전"
   },
   {
+   "file": "2026-12-09-evening.json",
+   "date": "2026-12-09",
+   "slot": "evening",
+   "label": "2026-12-09 오후"
+  },
+  {
    "file": "2026-12-08-morning.json",
    "date": "2026-12-08",
    "slot": "morning",
